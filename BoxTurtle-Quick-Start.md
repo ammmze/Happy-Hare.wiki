@@ -19,6 +19,7 @@ The terminology for BoxTurtle and HappyHare differ a bit. Terms map as follows:
 | ----------------- | --------------- |
 | Lane/Leg          | Gate            |
 | Trigger           | Pre-gate sensor |
+| AFC Stepper       | Gear stepper    |
 | Load sensor       | Gear sensor     |
 | Hub sensor        | Gate sensor     |
 | Tool start sensor | Extruder sensor |
