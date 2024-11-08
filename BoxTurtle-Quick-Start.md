@@ -90,11 +90,35 @@ Choose whether or not you want Endless Spool to be enabled. This let Happy Hare 
 
 <img width="753" alt="Screenshot 2024-11-07 at 6 11 08 PM" src="https://github.com/user-attachments/assets/5be79a54-e869-4871-b6eb-cc0b2a8afaa7">
 
-### 7. printer.cfg
+### 7. `printer.cfg`
 
 This is usually set to `y` on new Happy Hare installations, and `n` on existing ones.
 
 <img width="641" alt="Screenshot 2024-11-07 at 6 11 56 PM" src="https://github.com/user-attachments/assets/20cc31a1-5452-4390-b01c-5414408dacb0">
+
+### 8. `mmu.cfg`
+
+Review the pin aliases in your `mmu/base/mmu.cfg` to ensure they are correct. The pin aliases for the AFC Lite board should match up with the ones used by the official AFC software. If using MMB, they may be a little different.
+
+### 9. `mmu_hardware.cfg`
+
+Review the generated `mmu/base/mmu_hardware.cfg` to ensure things like:
+
+* Stepper direction pins are correct, inverting if necessary (adding/removing `!` as necessary).
+* Configure LEDs
+  * Standard BoxTurtle should set `chain_count: 4`
+  * Set `exit_range: 1-4`
+  * Remove `entry_range` and `status_index`
+
+### 9. `mmu_parameters.cfg`
+
+### 10. `dc_espooler_hw.cfg`
+
+Review `mmu/addons/dc_espooler_hw.cfg`. 
+
+* Each lane should be configured with a `rwd` pin. Depending on your hardware you may need to turn off `pwm` and `scale`.
+* You can also configure an `en` pin if needed (AFC Lite boards use the enable pin).
+
 
 ---
 
