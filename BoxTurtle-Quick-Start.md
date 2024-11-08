@@ -11,6 +11,19 @@ This quickstart guide explains how to install Happy Hare firmware for use with t
 > [!IMPORTANT]
 > BoxTurtle support is currently in a beta state.
 
+## ![#f03c15](resources/f03c15.png) ![#c5f015](resources/c5f015.png) ![#1589F0](resources/1589F0.png) Terminology
+
+The terminology for BoxTurtle and HappyHare differ a bit. Terms map as follows:
+
+| BoxTurtle Term    | Happy Hare Term |
+| ----------------- | --------------- |
+| Lane/Leg          | Gate            |
+| Trigger           | Pre-gate sensor |
+| Load sensor       | Gear sensor     |
+| Hub sensor        | Gate sensor     |
+| Tool start sensor | Extruder sensor |
+| Tool end sensor   | Toolhead sensor |
+
 ## ![#f03c15](resources/f03c15.png) ![#c5f015](resources/c5f015.png) ![#1589F0](resources/1589F0.png) Cloning Happy Hare Repo
 
 First, download the Happy Hare repository onto your Raspberry Pi using the `git` tool. Log into your Raspberry Pi via SSH (PuTTy on Windows):
@@ -111,6 +124,8 @@ Review the generated `mmu/base/mmu_hardware.cfg` to ensure things like:
   * Remove `entry_range` and `status_index`
 
 ### 9. `mmu_parameters.cfg`
+
+...
 
 ### 10. `dc_espooler_hw.cfg`
 
